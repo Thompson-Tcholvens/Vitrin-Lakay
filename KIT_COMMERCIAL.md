@@ -16,7 +16,7 @@ Ne pas promettre d'augmentation des ventes, de positionnement Google, de sécuri
 
 Réservé aux trois premiers clients, selon le plan actuel. Tarif régulier prévu ensuite : 199 USD.
 
-Périmètre : une page mobile, présentation de l'activité, coordonnées, menu/catalogue/services, boutons de contact, QR code, contenu en français et anglais si les textes nécessaires sont fournis. Les frais de domaine et les services externes sont séparés.
+Périmètre : une page mobile, présentation de l'activité, coordonnées, menu/catalogue/services, boutons de contact, QR code, contenu en kreyòl, français ou anglais si les textes nécessaires sont fournis. Les frais de domaine et les services externes sont séparés.
 
 ### 2. Site web Commandes — 349 USD
 
