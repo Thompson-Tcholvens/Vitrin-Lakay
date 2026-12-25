@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Maquette interactive locale d'une interface de gestion, créée pour illustrer une application web possible.">
+  <meta name="theme-color" content="#101b24"><title>Gestion Simple — Maquette Vitrin Lakay</title>
+  <link rel="stylesheet" href="styles.css"><script src="script.js" defer></script>
+</head>
+<body>
+  <div class="demo-warning"><b>MAQUETTE DE DÉMONSTRATION</b> — Données fictives stockées uniquement dans ce navigateur. Aucun serveur, compte client ou système de paiement n'est connecté.</div>
+  <header class="topbar"><a href="../../index.html" class="brand"><span>V.</span> Vitrin Lakay <small>/ LAB</small></a><div class="top-actions"><span class="local-tag">MODE LOCAL</span><a href="../../index.html">Retour au studio ↗</a></div></header>
+  <div class="layout">
+    <aside class="sidebar"><div class="sidebar-title">ESPACE DÉMO</div><a class="side-active" href="#tableau">▦ <span>Tableau de bord</span></a><a href="#demandes">☷ <span>Demandes</span></a><a href="#ajouter">＋ <span>Ajouter une demande</span></a><div class="side-bottom">COMPTE FICTIF<br><b>Entreprise Exemple</b></div></aside>
+    <main class="main" id="tableau">
+      <div class="page-heading"><div><p class="overline">VOTRE ESPACE / APERÇU</p><h1>Tableau de bord</h1><p class="sub">Une vue simple des demandes d'exemple de votre activité.</p></div><span class="demo-avatar">EE</span></div>
+      <section class="stats"><article><small>DEMANDES AFFICHÉES</small><strong id="total">0</strong><span>Éléments de démonstration</span></article><article><small>À TRAITER</small><strong id="pending">0</strong><span>Statut « À traiter »</span></article><article><small>TERMINÉES</small><strong id="done">0</strong><span>Statut « Terminée »</span></article></section>
+      <section class="panel" id="demandes"><div class="panel-head"><div><h2>Demandes récentes</h2><p>Les lignes ci-dessous sont des exemples fictifs.</p></div><button class="add-button" id="jump-add">＋ Ajouter</button></div><div class="table-wrap"><table><thead><tr><th>RÉF.</th><th>CLIENT</th><th>DEMANDE</th><th>DATE</th><th>STATUT</th><th></th></tr></thead><tbody id="requests-body"></tbody></table></div><p class="empty" id="empty" hidden>Aucune demande. Ajoutez un exemple avec le formulaire ci-dessous.</p></section>
+      <section class="panel form-panel" id="ajouter"><div class="panel-head"><div><h2>Ajouter une demande</h2><p>Les informations restent dans le stockage local de ce navigateur.</p></div></div><form id="request-form"><label>Nom du client<input id="client" name="client" maxlength="50" required placeholder="Ex. : Client Exemple"></label><label>Type de demande<input id="request" name="request" maxlength="70" required placeholder="Ex. : Demande de devis"></label><label>Date<input id="date" name="date" type="date" required></label><label>Statut<select id="status" name="status"><option>À traiter</option><option>En cours</option><option>Terminée</option></select></label><button class="add-button" type="submit">Enregistrer la demande</button><span class="form-feedback" id="feedback" role="status"></span></form></section>
+      <p class="footnote">Cette maquette sert uniquement à présenter une idée d'interface. Une application réelle exige une étude technique, un serveur adapté, des règles d'accès, des sauvegardes et des tests avant utilisation professionnelle.</p>
+    </main>
+  </div>
+</body></html>
