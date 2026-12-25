@@ -15,3 +15,16 @@ if (menuToggle && nav) {
 }
 const year = document.querySelector('#year');
 if (year) year.textContent = String(new Date().getFullYear());
+
+/* WhatsApp stays hidden until a parent/guardian-approved number is configured.
+   Format: country code + number only, without plus sign or punctuation. */
+const WHATSAPP_NUMBER = "";
+if (/^[1-9][0-9]{7,14}$/.test(WHATSAPP_NUMBER)) {
+  document.querySelectorAll("[data-whatsapp]").forEach(link => {
+    const message = link.dataset.whatsappMessage || "Bonjour Vitrin Lakay.";
+    link.href = "https://wa.me/" + WHATSAPP_NUMBER + "?text=" + encodeURIComponent(message);
+    link.hidden = false;
+    link.target = "_blank";
+    link.rel = "noopener";
+  });
+}
