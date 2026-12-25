@@ -18,7 +18,7 @@
 
 - Pages / écrans : [liste]
 - Fonctions incluses : [liste précise]
-- Langues : [FR / EN / autre]
+- Langues : [HT / FR / EN]
 - Éléments fournis par le client : [textes, photos, logo, prix, coordonnées]
 - Fonctions exclues ou reportées : [liste]
 
@@ -28,7 +28,7 @@
 - Domaine : [acheté par le client / coût séparé]
 - Hébergement : [inclus ou séparé, durée et conditions]
 - Services tiers : [liste et coût éventuel]
-- Maintenance : [option, montant et contenu]
+- Maintenance : [option — 25 USD/mois ou 250 USD/an — périmètre accepté ou non]
 
 ## 5. Calendrier et validation
 
