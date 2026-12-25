@@ -28,6 +28,17 @@ Exemples de besoins à étudier : suivi de demandes, tableau de bord, gestion si
 
 Ne pas accepter pour l'instant des projets qui exigent des paiements complexes, des données financières sensibles, des données médicales, de la conformité réglementaire ou une sécurité avancée sans encadrement d'un développeur expérimenté.
 
+### 4. Maintenance et suivi — 25 USD/mois ou 250 USD/an
+
+Option proposée après la mise en ligne du site. Le tarif annuel représente 50 USD de moins que douze paiements mensuels.
+
+Périmètre à reprendre dans le devis :
+- Jusqu'à deux petites demandes de mise à jour par mois (textes ou photos déjà fournis).
+- Vérification périodique des liens et formulaires principaux.
+- Assistance par e-mail pour les questions liées au site.
+
+Ne comprennent pas : nouvelles pages, refonte, nouvelles fonctionnalités, intégrations complexes, hébergement, domaine, e-mail professionnel ni frais de services tiers. Toute demande hors périmètre est évaluée séparément. Le début, la durée et les limites du service doivent être confirmés par écrit avec validation du parent/tuteur.
+
 ## Conditions de travail à confirmer sur chaque devis
 
 - Un périmètre écrit indique les pages, fonctions, langues et éléments fournis.
